@@ -21,7 +21,4 @@ object Constants {
 
     /** Количество приветственных экранов. */
     const val ONBOARDING_PAGES: Int = 3
-
-    /** Имя PDF-файла в assets. */
-    const val PRIVACY_PDF_ASSET: String = "privacy_policy.pdf"
 }

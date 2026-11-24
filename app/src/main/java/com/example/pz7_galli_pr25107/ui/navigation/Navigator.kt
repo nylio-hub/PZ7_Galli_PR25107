@@ -33,9 +33,6 @@ sealed class Screen(val key: String) {
     /** Успешная публикация. */
     data object Success : Screen("success")
 
-    /** Политика конфиденциальности (PDF). */
-    data object PrivacyPolicy : Screen("privacy")
-
     /** Пользовательское соглашение. */
     data object UserAgreement : Screen("agreement")
 
@@ -53,7 +50,6 @@ sealed class Screen(val key: String) {
             key == Landing.key -> Landing
             key == ScheduleGame.key -> ScheduleGame
             key == Success.key -> Success
-            key == PrivacyPolicy.key -> PrivacyPolicy
             key == UserAgreement.key -> UserAgreement
             key.startsWith("onboarding_") -> key.removePrefix("onboarding_").toIntOrNull()?.let(::Onboarding)
             else -> null
