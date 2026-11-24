@@ -28,11 +28,7 @@ import com.example.pz7_galli_pr25107.ui.theme.BrandText
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-/**
- * Назначение: ViewModel SplashScreen — определяет первый экран после задержки.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class SplashViewModel(
     private val navigator: Navigator,
     private val sessionUseCase: SessionUseCase
@@ -44,12 +40,14 @@ class SplashViewModel(
             val target = when {
                 sessionUseCase.shouldShowOnboarding() -> Screen.Onboarding(0)
                 else -> {
+                    // Восстанавливаем только «основные» экраны. Экран создания игры
+                    // и Success считаются временными — после перезапуска открывается главный.
                     val saved = sessionUseCase.lastScreen()?.let(Screen::fromKey)
-                    when {
-                        saved == null || saved is Screen.Splash || saved is Screen.Onboarding || saved is Screen.Success ->
-                            if (sessionUseCase.isAuthorized()) Screen.Landing else Screen.Login
-                        else -> saved
+                    val restorable = when (saved) {
+                        is Screen.Landing, is Screen.Login, is Screen.Register -> saved
+                        else -> null
                     }
+                    restorable ?: if (sessionUseCase.isAuthorized()) Screen.Landing else Screen.Login
                 }
             }
             navigator.replace(target)
@@ -57,11 +55,7 @@ class SplashViewModel(
     }
 }
 
-/**
- * Назначение: стартовый экран приложения по макету.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun SplashRoute(navigator: Navigator, container: AppContainer) {
     remember { SplashViewModel(navigator, container.sessionUseCase) }
