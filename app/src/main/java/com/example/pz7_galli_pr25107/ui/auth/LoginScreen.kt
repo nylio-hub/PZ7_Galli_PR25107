@@ -40,11 +40,7 @@ import com.example.pz7_galli_pr25107.ui.navigation.Screen
 import com.example.pz7_galli_pr25107.ui.theme.BrandPrimary
 import kotlinx.coroutines.launch
 
-/**
- * Назначение: ViewModel входа — проверка формы и авторизация через репозиторий.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class LoginViewModel(
     private val container: AppContainer,
     private val navigator: Navigator
@@ -102,11 +98,7 @@ class LoginViewModel(
     }
 }
 
-/**
- * Назначение: экран авторизации по макету с показом пароля.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun LoginRoute(navigator: Navigator, container: AppContainer) {
     val vm = remember { LoginViewModel(container, navigator) }

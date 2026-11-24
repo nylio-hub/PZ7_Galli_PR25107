@@ -42,11 +42,7 @@ import com.example.pz7_galli_pr25107.ui.navigation.Screen
 import com.example.pz7_galli_pr25107.ui.theme.BrandPrimary
 import kotlinx.coroutines.launch
 
-/**
- * Назначение: ViewModel регистрации — валидация полей и запрос на сервер.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class RegisterViewModel(
     private val container: AppContainer,
     private val navigator: Navigator
@@ -104,11 +100,7 @@ class RegisterViewModel(
     }
 }
 
-/**
- * Назначение: экран регистрации — Create Account зафиксирован, контент скроллится.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun RegisterRoute(navigator: Navigator, container: AppContainer) {
     val vm = remember { RegisterViewModel(container, navigator) }

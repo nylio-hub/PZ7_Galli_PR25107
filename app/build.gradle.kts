@@ -51,7 +51,6 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
-    implementation(libs.material.icons.core)
 
     // Сетевой слой: абстракция + библиотека (TODO: заменить демо на реальный API).
     implementation(libs.retrofit)

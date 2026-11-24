@@ -21,15 +21,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -63,11 +57,7 @@ import com.example.pz7_galli_pr25107.ui.theme.BrandText
 import com.example.pz7_galli_pr25107.ui.theme.BrandTextMuted
 import kotlinx.coroutines.delay
 
-/**
- * Назначение: основная кнопка в фирменном стиле макета.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun PrimaryButton(
     text: String,
@@ -86,11 +76,7 @@ fun PrimaryButton(
     }
 }
 
-/**
- * Назначение: поле ввода с ошибкой валидации и переключателем пароля.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun AppTextField(
     value: String,
@@ -227,19 +213,19 @@ fun AppBottomBar(onHome: () -> Unit, onCreateGame: () -> Unit, onProfile: () -> 
         NavigationBarItem(
             selected = true,
             onClick = onHome,
-            icon = { Icon(Icons.Filled.Home, contentDescription = "Главная") },
+            icon = { Text(text = "Гл", fontSize = 18.sp) },
             label = { Text("Главная") }
         )
         NavigationBarItem(
             selected = false,
             onClick = onCreateGame,
-            icon = { Icon(Icons.Filled.Add, contentDescription = "Создать игру") },
+            icon = { Text(text = "+", fontSize = 24.sp) },
             label = { Text("Игра") }
         )
         NavigationBarItem(
             selected = false,
             onClick = onProfile,
-            icon = { Icon(Icons.Filled.Person, contentDescription = "Профиль") },
+            icon = { Text(text = "Пр", fontSize = 18.sp) },
             label = { Text("Профиль") }
         )
     }
@@ -280,7 +266,7 @@ fun AppDrawer(
             ) {
                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
                     IconButton(onClick = onClose) {
-                        Icon(Icons.Filled.Close, contentDescription = "Закрыть меню")
+                        Text(text = "×", fontSize = 26.sp)
                     }
                 }
                 Spacer(modifier = Modifier.height(24.dp))
