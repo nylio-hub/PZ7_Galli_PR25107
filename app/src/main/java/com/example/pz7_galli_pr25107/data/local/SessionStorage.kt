@@ -4,11 +4,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import com.example.pz7_galli_pr25107.domain.repository.SessionRepository
 
-/**
- * Назначение: реализация хранилища сессии на SharedPreferences.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class SessionStorage(context: Context) : SessionRepository {
 
     private val prefs: SharedPreferences = context.applicationContext

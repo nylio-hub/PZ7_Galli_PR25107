@@ -15,12 +15,7 @@ import com.example.pz7_galli_pr25107.domain.usecase.SessionUseCase
 import com.example.pz7_galli_pr25107.domain.usecase.ValidateEmailUseCase
 import com.example.pz7_galli_pr25107.domain.usecase.ValidatePasswordUseCase
 
-/**
- * Назначение: контейнер зависимостей (ручной DI). Разделяет слои и позволяет
- * подменить реализацию репозитория без изменений интерфейсов.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class AppContainer(context: Context) {
 
     private val sessionRepository: SessionRepository = SessionStorage(context)

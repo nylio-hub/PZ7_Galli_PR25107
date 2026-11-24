@@ -5,11 +5,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.example.pz7_galli_pr25107.domain.usecase.SessionUseCase
 
-/**
- * Назначение: экраны приложения и их ключи для сохранения состояния.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 sealed class Screen(val key: String) {
 
     /** Стартовый экран. */
@@ -57,11 +53,7 @@ sealed class Screen(val key: String) {
     }
 }
 
-/**
- * Назначение: стек экранов и сохранение последнего экрана (модуль Г).
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class Navigator(private val sessionUseCase: SessionUseCase) {
 
     /** Текущий экран. */

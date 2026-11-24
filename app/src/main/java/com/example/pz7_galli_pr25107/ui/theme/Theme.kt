@@ -11,11 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 
-/**
- * Назначение: тёмная цветовая схема приложения.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 private val DarkColorScheme = darkColorScheme(
     primary = BrandPrimary,
     secondary = BrandAccent,
@@ -26,11 +22,7 @@ private val DarkColorScheme = darkColorScheme(
     onSurface = BrandText
 )
 
-/**
- * Назначение: светлая цветовая схема, соответствующая макету.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 private val LightColorScheme = lightColorScheme(
     primary = BrandPrimary,
     secondary = BrandAccent,
@@ -45,12 +37,7 @@ private val LightColorScheme = lightColorScheme(
     onError = Color.White
 )
 
-/**
- * Назначение: тема приложения. По умолчанию динамические цвета отключены, чтобы
- * соблюсти цвета макета на всех устройствах.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun PZ7_Galli_PR25107Theme(
     darkTheme: Boolean = isSystemInDarkTheme(),

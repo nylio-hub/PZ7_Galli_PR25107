@@ -2,11 +2,7 @@ package com.example.pz7_galli_pr25107.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-/**
- * Назначение: палитра приложения по макету Figma.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 val BrandPrimary = Color(0xFF6C5CE7)
 val BrandPrimaryDark = Color(0xFF5044C4)
 val BrandAccent = Color(0xFF00B894)

@@ -40,11 +40,7 @@ import com.example.pz7_galli_pr25107.ui.theme.BrandPrimary
 import com.example.pz7_galli_pr25107.ui.theme.BrandSurface
 import kotlinx.coroutines.launch
 
-/**
- * Назначение: ViewModel главного экрана — игры и боковое меню.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class LandingViewModel(
     private val container: AppContainer,
     private val navigator: Navigator
@@ -99,11 +95,7 @@ class LandingViewModel(
     }
 }
 
-/**
- * Назначение: главный экран Landing Screen с меню и нижней навигацией.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun LandingRoute(navigator: Navigator, container: AppContainer) {
     val vm = remember { LandingViewModel(container, navigator) }

@@ -9,12 +9,7 @@ import com.example.pz7_galli_pr25107.data.dto.AuthResponse
 import com.example.pz7_galli_pr25107.data.dto.GameRequest
 import com.example.pz7_galli_pr25107.data.dto.GameResponse
 
-/**
- * Назначение: абстракция сетевого источника. Реализуется Retrofit и демо-заглушкой,
- * поэтому библиотеку сети можно заменить без изменений домена и UI.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 interface RemoteApi {
 
     /**

@@ -7,11 +7,7 @@ import com.example.pz7_galli_pr25107.domain.model.Game
 import com.example.pz7_galli_pr25107.domain.model.NewGame
 import com.example.pz7_galli_pr25107.domain.model.RegistrationData
 
-/**
- * Назначение: абстракция репозитория аутентификации.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 interface AuthRepository {
 
     /**
@@ -29,11 +25,7 @@ interface AuthRepository {
     suspend fun register(data: RegistrationData): AppResult<AuthSession>
 }
 
-/**
- * Назначение: абстракция репозитория игр.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 interface GamesRepository {
 
     /**
@@ -47,11 +39,7 @@ interface GamesRepository {
     suspend fun getGames(): AppResult<List<Game>>
 }
 
-/**
- * Назначение: абстракция локального хранилища сессии и состояния.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 interface SessionRepository {
 
     /** Признак того, что приветствие отображалось. */

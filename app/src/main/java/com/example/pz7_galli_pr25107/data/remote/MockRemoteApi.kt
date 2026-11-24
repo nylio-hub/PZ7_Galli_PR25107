@@ -7,12 +7,7 @@ import com.example.pz7_galli_pr25107.data.dto.GameRequest
 import com.example.pz7_galli_pr25107.data.dto.GameResponse
 import java.io.IOException
 
-/**
- * Назначение: демо-реализация API для запуска без сервера. Email, начинающийся с
- * «error», имитирует ошибку — используется для проверки уведомлений модуля В.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class MockRemoteApi : RemoteApi {
 
     private val games = mutableListOf<GameResponse>()

@@ -12,11 +12,7 @@ import com.example.pz7_galli_pr25107.domain.repository.AuthRepository
 import com.example.pz7_galli_pr25107.domain.repository.GamesRepository
 import com.example.pz7_galli_pr25107.domain.repository.SessionRepository
 
-/**
- * Назначение: сценарий валидации email по шаблону name@domenname.ru.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class ValidateEmailUseCase {
 
     /**
@@ -31,11 +27,7 @@ class ValidateEmailUseCase {
     }
 }
 
-/**
- * Назначение: сценарий валидации пароля.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class ValidatePasswordUseCase {
 
     /**
@@ -50,11 +42,7 @@ class ValidatePasswordUseCase {
     }
 }
 
-/**
- * Назначение: сценарий входа с сохранением сессии.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class LoginUseCase(
     private val authRepository: AuthRepository,
     private val sessionRepository: SessionRepository
@@ -72,11 +60,7 @@ class LoginUseCase(
     }
 }
 
-/**
- * Назначение: сценарий регистрации пользователя.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class RegisterUseCase(
     private val authRepository: AuthRepository,
     private val sessionRepository: SessionRepository
@@ -94,37 +78,25 @@ class RegisterUseCase(
     }
 }
 
-/**
- * Назначение: сценарий публикации игры.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class CreateGameUseCase(private val gamesRepository: GamesRepository) {
 
     /**
      * Создаёт игру.
-     * @param newGame параметры формы Schedule Game.
+     * @param newGame параметры формы названия игр.
      * @return игра или ошибка.
      */
     suspend operator fun invoke(newGame: NewGame): AppResult<Game> = gamesRepository.createGame(newGame)
 }
 
-/**
- * Назначение: сценарий загрузки списка игр.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class LoadGamesUseCase(private val gamesRepository: GamesRepository) {
 
     /** @return список игр или ошибка. */
     suspend operator fun invoke(): AppResult<List<Game>> = gamesRepository.getGames()
 }
 
-/**
- * Назначение: сценарий управления состоянием сессии и приветствий.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class SessionUseCase(private val sessionRepository: SessionRepository) {
 
     /** @return true, если нужно показать приветствие. */

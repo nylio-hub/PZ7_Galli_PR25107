@@ -18,11 +18,7 @@ import androidx.compose.ui.unit.dp
 import com.example.pz7_galli_pr25107.ui.components.ScreenTopBar
 import com.example.pz7_galli_pr25107.ui.navigation.Navigator
 
-/**
- * Назначение: экран пользовательского соглашения с прокручиваемым текстом.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun UserAgreementRoute(navigator: Navigator) {
     Column(modifier = Modifier.fillMaxSize().background(Color.White)) {

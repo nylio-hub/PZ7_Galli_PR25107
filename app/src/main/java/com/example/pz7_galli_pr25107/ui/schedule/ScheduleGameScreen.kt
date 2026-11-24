@@ -57,11 +57,7 @@ import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
 
-/**
- * Назначение: ViewModel экрана Schedule Game — форма и системные пикеры даты/времени.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class ScheduleGameViewModel(
     private val container: AppContainer,
     private val navigator: Navigator
@@ -159,11 +155,7 @@ class ScheduleGameViewModel(
     }
 }
 
-/**
- * Назначение: экран Schedule Game с системными DatePicker и TimePicker.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ScheduleGameRoute(navigator: Navigator, container: AppContainer) {

@@ -45,11 +45,7 @@ private val PAGES = listOf(
     "Управляйте расписанием" to "Все ваши игры и даты всегда под рукой."
 )
 
-/**
- * Назначение: ViewModel приветствия — страницы и завершение онбординга.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class OnboardingViewModel(
     private val navigator: Navigator,
     private val sessionUseCase: SessionUseCase,
@@ -74,11 +70,7 @@ class OnboardingViewModel(
     }
 }
 
-/**
- * Назначение: приветственный экран, показываемый только при первом запуске.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun OnboardingRoute(navigator: Navigator, container: AppContainer, initialPage: Int) {
     val vm = remember { OnboardingViewModel(navigator, container.sessionUseCase, initialPage) }

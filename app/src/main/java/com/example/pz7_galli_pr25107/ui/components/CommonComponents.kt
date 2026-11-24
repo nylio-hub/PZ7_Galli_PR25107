@@ -121,11 +121,7 @@ fun AppTextField(
     )
 }
 
-/**
- * Назначение: индикатор загрузки поверх экрана.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun LoadingOverlay() {
     Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
@@ -133,11 +129,7 @@ fun LoadingOverlay() {
     }
 }
 
-/**
- * Назначение: уведомление об ошибке сети/сервера на 5 секунд с кнопкой закрытия.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun ErrorNotice(error: AppError?, onDismiss: () -> Unit, modifier: Modifier = Modifier) {
     if (error == null) return
@@ -158,11 +150,7 @@ fun ErrorNotice(error: AppError?, onDismiss: () -> Unit, modifier: Modifier = Mo
     }
 }
 
-/**
- * Назначение: логотип приложения.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun BrandLogo(modifier: Modifier = Modifier) {
     Box(
@@ -173,11 +161,7 @@ fun BrandLogo(modifier: Modifier = Modifier) {
     }
 }
 
-/**
- * Назначение: верхняя панель экрана с кнопками «назад» и меню.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun ScreenTopBar(
     title: String,
@@ -202,11 +186,7 @@ fun ScreenTopBar(
     }
 }
 
-/**
- * Назначение: нижняя навигация с центральной кнопкой создания игры.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun AppBottomBar(onHome: () -> Unit, onCreateGame: () -> Unit, onProfile: () -> Unit) {
     NavigationBar(containerColor = Color.White) {
@@ -231,11 +211,7 @@ fun AppBottomBar(onHome: () -> Unit, onCreateGame: () -> Unit, onProfile: () -> 
     }
 }
 
-/**
- * Назначение: боковое меню с анимацией, закрытием свайпом влево и крестиком.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun AppDrawer(
     isOpen: Boolean,
@@ -278,7 +254,7 @@ fun AppDrawer(
     }
 }
 
-/** Элемент бокового меню. */
+
 @Composable
 private fun DrawerItem(text: String, onClick: () -> Unit) {
     Text(
@@ -292,11 +268,7 @@ private fun DrawerItem(text: String, onClick: () -> Unit) {
     )
 }
 
-/**
- * Назначение: индикатор страницы приветствия.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun PageIndicator(current: Int, total: Int) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

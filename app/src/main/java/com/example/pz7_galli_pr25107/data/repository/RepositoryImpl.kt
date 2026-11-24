@@ -16,22 +16,14 @@ import com.example.pz7_galli_pr25107.domain.repository.GamesRepository
 import com.example.pz7_galli_pr25107.domain.repository.SessionRepository
 import java.io.IOException
 
-/**
- * Назначение: преобразование ошибок сети/сервера в AppError.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 internal fun mapNetworkError(throwable: Throwable): AppError = when (throwable) {
     is HttpException -> AppError.Server(throwable.code(), "Ошибка сервера ${throwable.code()}")
     is IOException -> AppError.Network("Нет соединения с Интернетом")
     else -> AppError.Unknown(throwable.localizedMessage ?: "Неизвестная ошибка")
 }
 
-/**
- * Назначение: реализация репозитория аутентификации через RemoteApi.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class AuthRepositoryImpl(private val remoteApi: RemoteApi) : AuthRepository {
 
     override suspend fun login(credentials: Credentials): AppResult<AuthSession> = try {
@@ -49,11 +41,7 @@ class AuthRepositoryImpl(private val remoteApi: RemoteApi) : AuthRepository {
     }
 }
 
-/**
- * Назначение: реализация репозитория игр через RemoteApi.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 class GamesRepositoryImpl(
     private val remoteApi: RemoteApi,
     private val sessionRepository: SessionRepository

@@ -26,11 +26,7 @@ import com.example.pz7_galli_pr25107.ui.navigation.Screen
 import com.example.pz7_galli_pr25107.ui.theme.BrandAccent
 import kotlinx.coroutines.delay
 
-/**
- * Назначение: экран Success с автоматическим возвратом на Landing Screen.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 @Composable
 fun SuccessRoute(navigator: Navigator) {
     LaunchedEffect(Unit) {

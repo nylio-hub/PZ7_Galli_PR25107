@@ -7,11 +7,7 @@ import com.example.pz7_galli_pr25107.domain.model.AuthSession
 import com.example.pz7_galli_pr25107.domain.model.Game
 import com.example.pz7_galli_pr25107.domain.model.NewGame
 
-/**
- * Назначение: преобразование DTO в доменные модели и обратно.
- * Дата создания: 24-11-2026
- * Автор создания: Участник 1
- */
+
 object Mappers {
 
     /**
