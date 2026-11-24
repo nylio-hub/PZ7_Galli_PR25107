@@ -286,7 +286,6 @@ fun AppDrawer(
                 Spacer(modifier = Modifier.height(24.dp))
                 DrawerItem("Главная") { onNavigate(Screen.Landing); onClose() }
                 DrawerItem("Создать игру") { onNavigate(Screen.ScheduleGame); onClose() }
-                DrawerItem("Политика конфиденциальности") { onNavigate(Screen.PrivacyPolicy); onClose() }
                 DrawerItem("Пользовательское соглашение") { onNavigate(Screen.UserAgreement); onClose() }
             }
         }

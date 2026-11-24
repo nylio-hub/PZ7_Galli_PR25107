@@ -75,7 +75,7 @@ class ScheduleGameViewModel(
         private set
     var minute by mutableIntStateOf(0)
         private set
-    var format by mutableStateOf("Online")
+    var format by mutableStateOf("Онлайн")
         private set
     var titleError by mutableStateOf<String?>(null)
         private set
@@ -174,7 +174,7 @@ fun ScheduleGameRoute(navigator: Navigator, container: AppContainer) {
             modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
                 .padding(horizontal = 24.dp)
         ) {
-            ScreenTopBar(title = "Schedule Game", onBack = { navigator.goBack() })
+            ScreenTopBar(title = "Создание игры", onBack = { navigator.goBack() })
             Spacer(modifier = Modifier.height(16.dp))
             Text(text = "Новая игра", style = MaterialTheme.typography.headlineMedium)
             Spacer(modifier = Modifier.height(24.dp))
@@ -200,7 +200,7 @@ fun ScheduleGameRoute(navigator: Navigator, container: AppContainer) {
             Text(text = "Формат", style = MaterialTheme.typography.titleMedium)
             Spacer(modifier = Modifier.height(8.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                listOf("Online", "Offline", "Hybrid").forEach { item ->
+                listOf("Онлайн", "Офлайн", "Смешанный").forEach { item ->
                     FilterChip(
                         selected = vm.format == item,
                         onClick = { vm.onFormatChange(item) },
@@ -209,7 +209,7 @@ fun ScheduleGameRoute(navigator: Navigator, container: AppContainer) {
                 }
             }
             Spacer(modifier = Modifier.height(32.dp))
-            PrimaryButton(text = "Publish", onClick = vm::onPublish)
+            PrimaryButton(text = "Опубликовать", onClick = vm::onPublish)
             Spacer(modifier = Modifier.height(24.dp))
         }
 
@@ -219,7 +219,7 @@ fun ScheduleGameRoute(navigator: Navigator, container: AppContainer) {
                 onDismissRequest = { vm.showDatePicker = false },
                 confirmButton = {
                     TextButton(onClick = { vm.onDateSelected(state.selectedDateMillis ?: vm.dateMillis) }) {
-                        Text("OK")
+                        Text("Выбрать")
                     }
                 },
                 dismissButton = {
@@ -241,7 +241,7 @@ fun ScheduleGameRoute(navigator: Navigator, container: AppContainer) {
                 onDismissRequest = { vm.showTimePicker = false },
                 title = { Text("Выберите время") },
                 confirmButton = {
-                    TextButton(onClick = { vm.onTimeSelected(state.hour, state.minute) }) { Text("OK") }
+                    TextButton(onClick = { vm.onTimeSelected(state.hour, state.minute) }) { Text("Выбрать") }
                 },
                 dismissButton = {
                     TextButton(onClick = { vm.showTimePicker = false }) { Text("Отмена") }
